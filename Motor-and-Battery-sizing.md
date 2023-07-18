@@ -1,1 +1,2 @@
-Mass of Long Link|
+|Consumables|Length|
+|-------|--------|
