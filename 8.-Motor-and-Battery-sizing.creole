@@ -12,3 +12,6 @@ Force=Total mass*9.8
 Torque=Force*Distance
       =356.29 Nm
 
+Battery Sizing
+
+<img width="482" alt="Battery" src="https://github.com/N-Division-2022-2023-Even/Repo-15/assets/130656504/177bb998-6a33-4d0c-80d3-b7cadda5764a">
