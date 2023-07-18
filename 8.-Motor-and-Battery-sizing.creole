@@ -1,0 +1,14 @@
+| Consumables | Length | Width | Thickness | Volume | Density | Quantity | Total Weight |
+|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
+| Long Link | 18cm | 1.5cm | 0.4cm^3 | 10.8 | 1.19 | 1 | 12.852 kg |
+| Short Link | 9cm | 1.5cm | 0.4cm^3 | 5.4 | 1.19 | 1 | 6.426 kg |
+| Track | 27 | 2cm | 0.1cm^3 | 5.4 | 2.7 | 1 | 14.58 kg |
+| Door | 35.3 | 29.3 | 0.3cm^3 | 310.287 | 1.19 | 1 | 369.24 kg |
+
+Total mass= Mass of Short link+Mass of Long Link+Mass of Track+Mass of Door
+          =(403.96)*10^-3 Kg
+Force=Total mass*9.8
+     =3958.808 N
+Torque=Force*Distance
+      =356.29 Nm
+
