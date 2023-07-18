@@ -14,4 +14,14 @@ Torque=Force*Distance
 
 Battery Sizing
 
-<img width="482" alt="Battery" src="https://github.com/N-Division-2022-2023-Even/Repo-15/assets/130656504/177bb998-6a33-4d0c-80d3-b7cadda5764a">
+Current required by DC motor = 3A
+Total motor = 1
+Total current required = 3 A
+
+Adapter should be of the rating 12V, 1 Amp
+
+Current required by Servo motor 
+Total motor = 1
+Current required by servo motor = 0.65A
+
+Adopter should be of the rating 5V, 3Amp
